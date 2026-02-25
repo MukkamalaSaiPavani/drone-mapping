@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document id="1rmfEooT54kCfyMEStbFt9kMDl-gHLFbQ">
+	<name>Untitled map</name>
+	<visibility>0</visibility>
+	<gx:CascadingStyle kml:id="__managed_style_24C14029C63DA5CEC72B">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.86916</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1D17E0A6493DA5CEC72B">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.24611</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0A13E24B753DA5CEC72B">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1D17E0A6493DA5CEC72B</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_24C14029C63DA5CEC72B</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="098A0744BA3DA5CEB0B7">
+		<name>Untitled measurement</name>
+		<LookAt>
+			<longitude>80.506011481843</longitude>
+			<latitude>16.38970099916742</latitude>
+			<altitude>53.13782017570804</altitude>
+			<heading>46.47844055132118</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>1537.400110991875</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A13E24B753DA5CEC72B</styleUrl>
+		<LineString>
+			<coordinates>
+				80.50136668467235,16.39423251429418,0 80.51100008322523,16.38482916023823,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+</Document>
+</kml>

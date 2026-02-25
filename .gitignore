@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+data/geotiff/*.tif
+data/output/*.json
+
+# VS Code
+.vscode/
